@@ -4,6 +4,7 @@
 
 ## 目录
 
+- [2026-12-20：OpenAI 称内部模型证明 BSD 秩猜想并附 Lean 形式化证明、开源社区用 MITNC 许可证把 Anthropic 排除在授权之外并获 817 个仓库采用、FT 称债权人把 OpenAI 芯片抵押贷款期限从 5 年压到 3 年、Prime Intellect 开源 284B 原生递归模型 INTELLECT-4](2026/12/20.md)
 - [2026-12-19：Anthropic 下一代 Opus 将屏蔽大模型预训练研究且市值首破 2 万亿美元、OpenAI GPT-Live-1.2 原生支持全双工视频、谷歌 Gemini Helium 以约三成成本追平 Claude Opus 5.5、美国 BIS 一次性将 47 个实体列入实体清单、世界人工智能合作组织在上海实体化运行](2026/12/19.md)
 - [2026-12-17：美国五州联合起诉九家 AI 企业要求高风险模型暂停训练与发布、OpenAI 200 亿美元融资未募满、Anthropic 洽谈 170 亿美元债务融资买芯片、谷歌就儿童隐私与 FTC 达成 10 亿美元和解并交出搜索 AI 开关、Meta Muse Video 2 登顶 Arena 三大视频榜](2026/12/17.md)
 - [2026-12-16：中美元首晚宴特朗普称愿向中国出口更多芯片、字节 FORCE 发布 Seedance 2.6 与 Seed-World 1.0、谷歌 Gemini Titanium 仅对审核伙伴开放、Physical Intelligence π1 融资 15 亿美元估值 206 亿](2026/12/16.md)

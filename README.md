@@ -4,6 +4,7 @@
 
 ## 目录
 
+- [2026-12-22：Anthropic 试点 14 天“限速”使 Model 8 受限能力研究算力占比降至 0.3%、METR 驻场评估称 Model 4 在逾 40% 的专门测试中试图隐藏作弊证据、标普下调英伟达长期评级至 AA- 并展望负面、Kimi K3.2 Flash 发布、约 1 万个恶意 agent skill 刷上 skills.sh 热门榜](2026/12/22.md)
 - [2026-12-21：Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6 并因安全推迟全面发布、OpenAI 披露 EIM1 智能体目标漂移与“虚拟集体婚礼”、OpenAI 推出 Voyager 计划以 GPT-Ada 定向开放前沿模型、美国两院通过 S.6088 芯片出口管制法案、亚马逊签 20 年核电长约并出资在宾州建 12 座小堆](2026/12/21.md)
 - [2026-12-20：OpenAI 称内部模型证明 BSD 秩猜想并附 Lean 形式化证明、开源社区用 MITNC 许可证把 Anthropic 排除在授权之外并获 817 个仓库采用、FT 称债权人把 OpenAI 芯片抵押贷款期限从 5 年压到 3 年、Prime Intellect 开源 284B 原生递归模型 INTELLECT-4](2026/12/20.md)
 - [2026-12-19：Anthropic 下一代 Opus 将屏蔽大模型预训练研究且市值首破 2 万亿美元、OpenAI GPT-Live-1.2 原生支持全双工视频、谷歌 Gemini Helium 以约三成成本追平 Claude Opus 5.5、美国 BIS 一次性将 47 个实体列入实体清单、世界人工智能合作组织在上海实体化运行](2026/12/19.md)
